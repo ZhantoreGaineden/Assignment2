@@ -1,0 +1,177 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #000;
+  color: #fff;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+  padding: 15px 30px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+
+nav a {
+  color: #ccc;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover,
+nav a.active {
+  color: #fff;
+  border-bottom: 2px solid #fff;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.hero-img img {
+  max-width: 400px;
+  border-radius: 15px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #fff;
+  color: #000;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #f00;
+  color: #fff;
+}
+
+/* Страница тренеров */
+.trainers {
+  padding: 40px;
+}
+
+.trainer-card {
+  display: flex;
+  align-items: center;
+  background: #111;
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.trainer-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin-right: 20px;
+}
+
+.trainer-info h3 {
+  margin: 0 0 10px;
+}
+
+footer {
+  text-align: center;
+  background: #111;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+
+.services {
+  padding: 40px;
+}
+.service-card {
+  background: #111;
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+
+.price-table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: #111;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.price-table th, .price-table td {
+  padding: 15px;
+  border: 1px solid #333;
+  text-align: center;
+}
+.price-table th {
+  background: #222;
+  color: #f00;
+}
+
+
+.contacts {
+  padding: 40px;
+}
+.contacts form {
+  margin-top: 20px;
+  background: #111;
+  padding: 20px;
+  border-radius: 12px;
+  width: 400px;
+}
+.contacts input,
+.contacts textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: none;
+}
+.contacts button {
+  width: 100%;
+}
+body {
+  margin: 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+  background-color: #000;
+  color: #fff;
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+p, a, td, th, input, textarea, button {
+  font-weight: 400;
+}
+nav a {
+  font-weight: 600;
+}
